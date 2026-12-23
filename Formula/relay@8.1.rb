@@ -5,12 +5,12 @@ class RelayAT81 < Formula
   homepage "https://relay.so"
 
   stable do
-    url "https://github.com/cachewerk/relay.git", tag: "v0.63.0"
+    url "https://github.com/cachewerk/relay.git", tag: "v0.63.1"
 
     resource "ext-relay" do
       # stable: php8.1-darwin-arm64
-      url "https://builds.r2.relay.so/v0.63.0/relay-v0.63.0-php8.1-darwin-arm64.tar.gz"
-      sha256 "455a77d125acc2cf50bac22e16d6807bf25c88fa30ea075f75ba009fde943eb7"
+      url "https://builds.r2.relay.so/v0.63.1/relay-v0.63.1-php8.1-darwin-arm64.tar.gz"
+      sha256 "adde2391a9528bd66ab2e8b046c0d9017918c37284921dc2245a78b9dd9aae14"
     end
   end
 
